@@ -1,9 +1,11 @@
 import { cn } from '@/lib/utils';
 
+const logoSource = `${import.meta.env.BASE_URL}desi-clutch-logo.png`;
+
 export function LogoMark({ className }: { className?: string }) {
   return (
     <img
-      src="/desi-clutch-logo.png"
+      src={logoSource}
       alt="DESI CLUTCH"
       className={cn('h-auto w-full object-contain', className)}
     />
